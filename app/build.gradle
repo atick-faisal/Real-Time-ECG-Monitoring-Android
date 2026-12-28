@@ -12,6 +12,7 @@ plugins {
 
 android {
     compileSdk = rootProject.ext.compileSdkVersion
+    compileSdkMinor = rootProject.ext.compileSdkMinorVersion
 
     defaultConfig {
         applicationId = "dev.atick.czone"

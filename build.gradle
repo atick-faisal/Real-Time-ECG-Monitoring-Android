@@ -12,6 +12,7 @@ plugins {
 // Define shared configuration properties
 ext {
     compileSdkVersion = 37
+    compileSdkMinorVersion = 1
     minSdkVersion = 26
     targetSdkVersion = 37
     versionCode = 41
